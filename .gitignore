@@ -1,0 +1,8 @@
+*.exe
+*.out
+*.test
+.idea/
+.vscode/
+bin/
+dist/
+
